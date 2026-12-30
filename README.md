@@ -3,7 +3,7 @@
 **Independent Senior Full-Stack, Cross-Platform Mobile & AI Systems Engineer (10+ Years)**
 Async-first remote builder (`UTC+8`, collaborating worldwide) · Open for high-impact remote contracts, Web3/AI grants & technical advisory.
 
-[Portfolio & Services](https://shang309073819.github.io/) · [Resume (PDF)](https://shang309073819.github.io/resume.pdf) · [Email](mailto:shangshang.chen.css@gmail.com)
+[Portfolio](https://shang309073819.github.io/) · [Hire on Contra (0% Fee)](https://contra.com/shangshang_chen_zmqoj293/services) · [X (@shangshang_css)](https://x.com/shangshang_css) · [Resume (PDF)](https://shang309073819.github.io/resume.pdf) · [Email](mailto:shangshang.chen.css@gmail.com)
 
 ---
 
@@ -15,14 +15,14 @@ Async-first remote builder (`UTC+8`, collaborating worldwide) · Open for high-i
 
 ### Featured Project
 
-- **[NymShield BNB](https://github.com/shang309073819/nymshield-bnb)** ([Live Verification Dashboard](https://shang309073819.github.io/nymshield-bnb/)) — Fail-closed Nym Mixnet privacy router, socket-level leak guard, BNB Chain wallet CLI, and 5-tool MCP server spanning BSC, opBNB L2, and BNB Greenfield. Built for the BNB Privacy Hackathon (Nym Track).
+- **[NymShield BNB](https://github.com/shang309073819/nymshield-bnb)** ([Live Dashboard](https://shang309073819.github.io/nymshield-bnb/) · [HackQuest Entry](https://www.hackquest.io/projects/NymShield-BNB-NjjiJL)) — Fail-closed Nym Mixnet privacy router, socket-level leak guard, BNB Chain wallet CLI, and 5-tool MCP server spanning BSC, opBNB L2, and BNB Greenfield. Submitted to the BNB Privacy Hackathon (Nym Track).
 
-### Available Fixed-Scope Remote Services
+### Productized Fixed-Scope Remote Services (Book Directly on Contra)
 
-| Engagement | What You Get | Typical Timeline |
-| --- | --- | --- |
-| **AI MVP Production Rescue** | Full architecture/security audit, bug & auth fixes, clean CI/CD & production deployment for AI-coded prototypes | 1–2 weeks |
-| **MCP Server & AI Agent Tooling** | Custom production MCP servers, eval suites, and reliable API/chain connectors for Claude, Cursor & custom agents | 1–2 weeks |
-| **Cross-Platform Mobile / Web Build** | Production TypeScript/React or KMP/Compose client built to spec with automated E2E verification | 2–4 weeks |
+| Service Package | Price (USD) | Timeline | Direct Link |
+| --- | :---: | :---: | --- |
+| **AI-Coded MVP Architecture & Security Audit** | $1,200 | 1 week | [Book on Contra](https://contra.com/s/eAPcoec3-ai-coded-mvp-architecture-and-security-audit) |
+| **Custom MCP Server & AI Agent Tooling** | $2,500 | 1 week | [Book on Contra](https://contra.com/s/U2grPOFU-custom-mcp-server-and-ai-agent-tooling) |
+| **AI MVP Production Rescue & Clean Launch** | $3,800 | 2 weeks | [Book on Contra](https://contra.com/s/XlEQqbqs-ai-mvp-production-rescue-and-clean-launch) |
 
-Reach out via [shangshang.chen.css@gmail.com](mailto:shangshang.chen.css@gmail.com) or inspect my live work at [shang309073819.github.io](https://shang309073819.github.io/).
+Reach out via [shangshang.chen.css@gmail.com](mailto:shangshang.chen.css@gmail.com) or [@shangshang_css](https://x.com/shangshang_css).
