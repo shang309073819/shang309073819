@@ -9,12 +9,13 @@ Async-first remote builder (`UTC+8`, collaborating worldwide) · Open for high-i
 
 ### What I Build
 
-- **AI Agent Tooling & MCP Infrastructure:** Production Model Context Protocol (MCP) servers, LLM evaluation harnesses, and autonomous engineering workflows.
+- **AI Agent Tooling & MCP Infrastructure:** Production Model Context Protocol (MCP) servers, shared multi-agent memory & governance engines, and LLM evaluation harnesses.
 - **Privacy-First Web3 & Networking:** Fail-closed Nym Mixnet routers, EVM/BNB Chain tooling (BSC, opBNB L2, Greenfield), offline EIP-155 signing, and leak-guard verification.
 - **Cross-Platform Mobile & Full-Stack Web:** 10+ years shipping high-traffic TypeScript/React, Python, and Kotlin Multiplatform / Compose mobile clients from zero to production.
 
-### Featured Project
+### Featured Open-Source Projects
 
+- **[ContextLedger](https://github.com/shang309073819/contextledger)** ([Live 2-Min Trace Inspector](https://shang309073819.github.io/contextledger/) · [Demo Video & Deck](https://github.com/shang309073819/contextledger/releases/tag/v0.1.0)) — Governed shared memory, PostgreSQL/YugabyteDB policy gates, self-learning gap repair, and stdio MCP server for multi-agent engineering (Claude Code, Cursor, Codex) on Meko Cloud. Live verified: **-84.02% input tokens (6.26x)**, **0.9993** cross-agent promoted recall (`PR-142` 4/5 → 5/5), and `selflearning_verify` score **0.5248 → 0.8273**. Submitted to ContextCon 2027 (YugabyteDB × Meko).
 - **[NymShield BNB](https://github.com/shang309073819/nymshield-bnb)** ([Live Dashboard](https://shang309073819.github.io/nymshield-bnb/) · [HackQuest Entry](https://www.hackquest.io/projects/NymShield-BNB-NjjiJL)) — Fail-closed Nym Mixnet privacy router, socket-level leak guard, BNB Chain wallet CLI, and 5-tool MCP server spanning BSC, opBNB L2, and BNB Greenfield. Submitted to the BNB Privacy Hackathon (Nym Track).
 
 ### Productized Fixed-Scope Remote Services (Book Directly on Contra)
